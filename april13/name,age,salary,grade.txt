@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main(){
+    int age;
+    double salary;
+    char grade;
+    char name[50];
+    printf("enter your name:");
+    scanf("%s",name);
+    printf("enter your age:");
+    scanf("%d",&age);
+    printf("enter your salary:");
+    scanf("%lf",&salary);
+    printf("enter your grade:");
+    scanf(" %c",&grade);
+    printf("\n----student details---\n");
+    printf("name    : %s\n",name);
+    printf("age     : %d\n",age);
+    printf("salary  : %.2lf\n",salary);
+    printf("grade   : %c\n",grade);
+    return 0;
+    
+}
